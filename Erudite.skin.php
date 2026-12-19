@@ -9,6 +9,9 @@
 
 use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Output\OutputPage;
+use MediaWiki\Parser\ParserOptions;
+use MediaWiki\Parser\Sanitizer;
 
 class SkinErudite extends SkinTemplate {
 
